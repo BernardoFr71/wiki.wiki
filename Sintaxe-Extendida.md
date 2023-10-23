@@ -13,3 +13,8 @@ Numero | Nome | Código Postal | Morada
 ## Emojis
 
 👍 
+
+## Listas de tarefas
+
+- [ ] estudar aulas de git
+- [ ] estudar java
