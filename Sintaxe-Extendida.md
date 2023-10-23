@@ -9,3 +9,7 @@ Numero | Nome | Código Postal | Morada
 Numero | Nome | Código Postal | Morada
 ------: | ---- | :-------------: | :------
 123    | Antonio | 8000       | Rua da Praia
+
+## Emojis
+
+👍 
