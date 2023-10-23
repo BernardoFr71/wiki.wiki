@@ -87,6 +87,6 @@ _itálico_ pode ser obtido mantendo a frase pretendida ente dois _ ou *
 Para criar links
 
 * Link Absoluto para um site: [Github](https://github.com)
-* Link para uma seção na mesma página: [voltar para o inicio](#[A-sintaxe-básica-do-Markdown]
+* Link para uma seção na mesma página: [voltar para o inicio](#[a-sintaxe-básica-do-markdown]
 * Link para um ficheiro no repositório: [README](../blob/main/README.md)  
 * Link para outra página do wiki: **TODO**
