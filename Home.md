@@ -93,7 +93,7 @@ Para criar links
 
 ## Imagens
 
-|[markdown](https://www.google.com/url?sa=i&url=https%3A%2F%2Fkinsta.com%2Fknowledgebase%2Fwhat-is-github%2F&psig=AOvVaw2hzOtDMJjhY8DLkul76L2Y&ust=1698159762392000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCPi9uKS4jIIDFQAAAAAdAAAAABAE)
+|[markdown](https://kinsta.com/wp-content/uploads/2018/04/what-is-github-1-1-1024x512.png)
 
 codigo numa linha `print("Hello WORLD")`...
 
