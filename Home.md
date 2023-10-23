@@ -99,7 +99,7 @@ codigo numa linha `print("Hello WORLD")`...
 
 BLOCOS DE CODIGO:
 
-```
+```python
 if __name__ == '__main__':
     print("Hello World!")
 ```
