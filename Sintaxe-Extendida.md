@@ -18,3 +18,10 @@ Numero | Nome | Código Postal | Morada
 
 - [ ] estudar aulas de git
 - [ ] estudar java
+- [x] fazer trabalho
+
+# Alertas GITHUB
+
+> [!NOITE]
+> Uma nota no documento 
+
