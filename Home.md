@@ -90,3 +90,17 @@ Para criar links
 * Link para uma seção na mesma página: [voltar para o inicio](#[a-sintaxe-básica-do-markdown])
 * Link para um ficheiro no repositório: [README](../blob/main/README.md)  
 * Link para outra página do wiki: **TODO**
+
+## Imagens
+
+|[markdown](
+
+codigo numa linha `print("Hello WORLD")`...
+
+BLOCOS DE CODIGO:
+
+```
+if __name__ == '__main__':
+    print("Hello World!")
+```
+
