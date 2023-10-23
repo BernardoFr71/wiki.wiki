@@ -80,4 +80,15 @@ _itálico_ pode ser obtido mantendo a frase pretendida ente dois _ ou *
 
 **negrito** isto aparece em negrito
 
+~~texto rasurado~~
+
+## Links 
+
+Para criar links
+
+* Link Absoluto para um site: [Github](https://github.com)
+* Link para uma seção na mesma página: [voltar para o inicio](#a-sintaxe-basica-do-markdown)
+* Link para um ficheiro no repositório: [README]()  
+
+
  
