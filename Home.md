@@ -104,3 +104,10 @@ if __name__ == '__main__':
     print("Hello World!")
 ```
 
+## Citação de texto
+
+para "citar" um texto deve-se iniciar a linha com >
+
+> era uma vez
+> blabla..
+> ola
