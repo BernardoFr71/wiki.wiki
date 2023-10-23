@@ -88,7 +88,5 @@ Para criar links
 
 * Link Absoluto para um site: [Github](https://github.com)
 * Link para uma seção na mesma página: [voltar para o inicio](#a-sintaxe-basica-do-markdown)
-* Link para um ficheiro no repositório: [README]()  
-
-
- 
+* Link para um ficheiro no repositório: [README](../blob/main/README.md)  
+* Link para outra página do wiki: **TODO**
